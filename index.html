@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Smart CPU & I/O Analyzer</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+<h1>🚀 Smart CPU & I/O Analyzer</h1>
+
+<textarea id="instructions" placeholder="Enter instructions..."></textarea>
+
+<div class="buttons">
+<button onclick="runSimulation()">▶ Run</button>
+<button onclick="nextCycle()">⏭ Next</button>
+<button onclick="resetSim()">🔄 Reset</button>
+<button onclick="openRipes()">🔗 Ripes</button>
+</div>
+
+<table id="pipelineTable"></table>
+
+<h2>I/O Simulation</h2>
+<select id="ioMode">
+<option>Programmed I/O</option>
+<option>Interrupt I/O</option>
+<option>DMA</option>
+</select>
+
+<button onclick="simulateIO()">⚡ Simulate I/O</button>
+
+<canvas id="chart"></canvas>
+
+<div id="output"></div>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
